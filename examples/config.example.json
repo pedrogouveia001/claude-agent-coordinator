@@ -1,0 +1,28 @@
+{
+  "allowedUserId": 123456789,
+  "defaultModel": "sonnet",
+  "claudeArgs": ["--allowedTools", "Read,Grep,Glob,WebSearch,WebFetch,Agent"],
+  "bots": {
+    "work": {
+      "token": "TELEGRAM_BOT_TOKEN",
+      "title": "Work",
+      "agent": "backend-engineer",
+      "cwd": "",
+      "systemPrompt": "Default specialist: backend-engineer (APIs, databases, infra)."
+    },
+    "study": {
+      "token": "TELEGRAM_BOT_TOKEN",
+      "title": "Study",
+      "agent": "tutor",
+      "cwd": "",
+      "systemPrompt": "Default specialist: tutor. Use the Socratic method; do not hand out finished answers."
+    },
+    "personal": {
+      "token": "TELEGRAM_BOT_TOKEN",
+      "title": "Personal",
+      "agent": "assistant",
+      "cwd": "",
+      "systemPrompt": "Default specialist: assistant (routine, tasks, reminders)."
+    }
+  }
+}

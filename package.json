@@ -1,0 +1,12 @@
+{
+  "name": "claude-agent-coordinator",
+  "version": "0.1.0",
+  "description": "Several Telegram bots, one headless Claude Code coordinator that routes to subagents, with an MCP permission server for browser agents.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node src/watchdog.mjs",
+    "test": "node --test"
+  }
+}
